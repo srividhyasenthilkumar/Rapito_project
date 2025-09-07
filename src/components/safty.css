@@ -1,0 +1,151 @@
+.saftyh1{
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+.sapara{
+    
+    font-size: 20px;
+}
+.safty-container{
+    width: 450px;
+}
+.saftyimg{
+    width: 190px;
+    height: 250px;
+    padding: 20px;
+    border-radius: 50px;
+    image-rendering: cover;
+}
+.card{
+ height: 600px;
+ width: 700px;
+}
+.saftydiv{
+ align-items: center;
+ margin-left: 300px;
+}
+.card-img{
+    height: 500px;
+    width: 700px;
+    margin-top: 50px;
+    border-radius: 50px;
+}
+.saftyh12{
+    margin-top: 50px;
+    overflow: hidden;
+    margin-left: 50px;
+}
+.saftypara1{
+    width: 600px;
+    font-size: 25px;
+}
+.btn-safty1{
+    margin-left: 500px;
+    margin-right: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+@media screen and (min-width: 300px) and (max-width: 800px) {
+.saftydiv{
+ align-items: center;
+ margin-left: 60px;
+}
+.card-img{
+    height: 300px;
+    width: 350px;
+    margin-top: 50px;
+    border-radius: 50px;
+}
+.saftyh12{
+    margin-top: 50px;
+    overflow: hidden;
+    margin-left: 50px;
+}
+.saftypara1{
+    width: 300px;
+    font-size: 25px;
+}
+.safty3{
+    background-color: rgb(252, 170, 19);
+    height: fit-content;
+    width: 1000px;
+    margin-bottom: 50px;
+    overflow: hidden;
+}
+.safty-container-scond {
+    height: 100rem;
+}
+.saftydiv{
+    width: 330px;
+    margin-left: 0px;
+}
+.saftydiv>.card-img{
+    width: 280px;
+    margin-left: 20px;
+}
+.container-item{
+    align-items: center;
+}
+.container-item>.saftyimg{
+    width: 250px;
+}
+.safty3{
+    width: 350px;
+    height: fit-content;
+}
+.container>.safty-container-scond {
+    width: 300px;
+    margin-left: 0px;
+   height: fit-content;
+
+}
+.container>.safty-container-scond>.row>.m-2>.safty-container>h2{
+    width: 250px;
+}
+.container>.safty-container-scond>.row>.m-2>.safty-container{
+    width: 300px;
+}
+.container>.safty-container-scond>.row>.m-2>.container-item>h2{
+    width: 250px;
+}
+.container>.safty-container-scond>.row>.m-2>.container-item>p{
+    width: 250px;
+}
+}
+.btn-safty1{
+    margin-left: 100px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+}
+.safty3{
+    background-color: rgb(252, 170, 19);
+    height: fit-content;
+    width: 1000px;
+    margin-bottom: 50px;
+}
+h2{
+    width: 350px;
+    overflow: hidden;
+}
+.saftyh1{
+    margin-top: 100px;
+}
+.safty-para2{
+    font-size: 21px;
+  font-weight: lighter;
+  width: 350px;
+}
+.fa-safy-icon{
+    font-size: 50px;
+    margin-top: 20px;
+}
+.hr{
+    color: white;
+    background-color: wheat;
+}

@@ -1,0 +1,63 @@
+.contact-h1{
+    margin-top: 100px;
+    margin-left: 150px;
+    overflow: visible;
+}
+
+.container-item{
+    margin-top: 100px;
+}
+.contact-para{
+    margin-top: 50px;
+    margin-left: 150px;
+    font-size: 15px;
+    margin-bottom:50px ;
+}
+label.required::after {
+  content: " *";
+  color: red;
+}
+.contact-btn{
+    width: 1000px;
+    background-color: rgb(244, 177, 52);
+}
+@media screen and (min-width: 300px) and (max-width: 710px) {
+.contact-btn{
+    width: 500px;
+}
+.contact-h1{
+    margin-left: 20px;
+    margin-top: 100px;
+}
+.contact-para{
+    margin-left: 20px;
+}
+.contact-div-2{
+    margin-left: 0px;
+    width: 100px;
+}
+.contact-div-2>.conatact-div>h6{
+    width: 200px;
+}
+.contact-second-h6{
+    width: 100px;
+}
+.contact-second-p{
+    width: 200px;
+}
+.submit{
+   width: 200px;
+}
+}
+.form-control::placeholder {
+ font-size: 10px;
+}
+.contact-div-2{
+    width:360px;
+    margin-left: 80px;
+}
+.contact-second-h6{
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 0px;
+}
